@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A1 Tech Solution | B2B Lead Auditor & AI Pitcher</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="glow-bg bg-blue"></div>
+    <div class="glow-bg bg-gold"></div>
+
+    <header class="app-header">
+        <div class="header-logo">
+            <div class="logo-box">
+                <span class="logo-text-a1">A1</span>
+            </div>
+            <div class="logo-title">
+                <h1>Lead Audit & Cold Pitcher</h1>
+                <span class="agency-tag">by A1 Tech Solution</span>
+            </div>
+        </div>
+        <nav class="header-nav">
+            <a href="../index.html" class="nav-back-btn">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></svg>
+                Back to Hub
+            </a>
+        </nav>
+    </header>
+
+    <main class="app-container">
+        <!-- Left Panel: Input Lead Form -->
+        <section class="lead-panel glass-card">
+            <div class="panel-header">
+                <svg xmlns="http://www.w3.org/2000/svg" class="panel-icon icon-blue" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg>
+                <h2>Lead Targeting Scraper</h2>
+            </div>
+            
+            <div class="form-container">
+                <div class="form-group">
+                    <label for="lead-url">Prospect Website URL</label>
+                    <input type="text" id="lead-url" value="https://www.chicagopizzahouse.com" placeholder="https://example.com">
+                </div>
+
+                <div class="form-group">
+                    <label for="lead-owner">Owner/Decision Maker Name</label>
+                    <input type="text" id="lead-owner" value="Michael Santore" placeholder="e.g., John Smith">
+                </div>
+
+                <div class="form-group">
+                    <label for="lead-niche">Business Industry</label>
+                    <select id="lead-niche">
+                        <option value="restaurant">Restaurant & Catering</option>
+                        <option value="medical">Dental & Medical Clinics</option>
+                        <option value="home-services">Local HVAC & Home Services</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="outreach-channel">Outreach Pitch Channel</label>
+                    <div class="toggle-buttons">
+                        <button class="channel-btn active" data-channel="email">Cold Email</button>
+                        <button class="channel-btn" data-channel="linkedin">LinkedIn Intro</button>
+                    </div>
+                </div>
+
+                <button id="btn-audit" class="btn btn-blue btn-glow">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                    Run Audited Scrape
+                </button>
+            </div>
+
+            <!-- Scraping Steps Log Console -->
+            <div class="scraper-console">
+                <div class="console-title">Scraper Activity Feed</div>
+                <div class="console-lines" id="scraper-log">
+                    <div class="log-line system">Waiting for target URL injection...</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Right Panels Area: Output Scorecard and AI Composer -->
+        <section class="results-dashboard">
+            <!-- Scorecard Panel -->
+            <div class="glass-card scorecard-panel">
+                <div class="panel-header">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="panel-icon icon-gold" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                    <h2>Website Audit Scorecard</h2>
+                </div>
+                
+                <div class="scorecard-body" id="scorecard-body">
+                    <!-- Placeholder state -->
+                    <div class="dashboard-placeholder" id="dashboard-placeholder">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="muted-icon"><path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"/><polyline points="14 2 14 8 20 8"/></svg>
+                        <h3>Ready for Scraper Launch</h3>
+                        <p>Inject a prospect website URL and start the audited scrape to review performance and code faults.</p>
+                    </div>
+
+                    <!-- Main Dashboard (hidden initially) -->
+                    <div class="dashboard-content hidden" id="dashboard-content">
+                        <div class="score-circle-row">
+                            <div class="score-gauge-container">
+                                <svg class="score-gauge" viewBox="0 0 36 36">
+                                    <path class="gauge-bg" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+                                    <path class="gauge-fill" id="gauge-fill-val" stroke-dasharray="0, 100" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+                                </svg>
+                                <div class="gauge-text">
+                                    <span id="gauge-percentage">0%</span>
+                                    <span class="subtext">SEO & Performance</span>
+                                </div>
+                            </div>
+
+                            <div class="metrics-grid">
+                                <div class="metric-box">
+                                    <span class="label">Mobile Load Speed</span>
+                                    <span class="val bad" id="metric-speed">--s</span>
+                                </div>
+                                <div class="metric-box">
+                                    <span class="label">Mobile Responsive</span>
+                                    <span class="val" id="metric-responsive">--</span>
+                                </div>
+                                <div class="metric-box">
+                                    <span class="label">SSL Certificate</span>
+                                    <span class="val" id="metric-ssl">--</span>
+                                </div>
+                                <div class="metric-box">
+                                    <span class="label">Call-to-Action</span>
+                                    <span class="val bad" id="metric-cta">--</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="audit-details-list">
+                            <h3>Scraper Core Findings:</h3>
+                            <ul class="findings-list">
+                                <li class="finding bad" id="finding-speed">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="finding-icon"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+                                    <span class="finding-text">Site takes 4.8 seconds to load on mobile networks. Ideal speed is &lt; 2 seconds.</span>
+                                </li>
+                                <li class="finding bad" id="finding-cta">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="finding-icon"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+                                    <span class="finding-text">No clear conversion Call-To-Action (CTA) above the fold. Potential lead leak.</span>
+                                </li>
+                                <li class="finding good" id="finding-responsive">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="finding-icon"><polyline points="20 6 9 17 4 12"/></svg>
+                                    <span class="finding-text">CSS media queries present. Page elements reflow for mobile devices.</span>
+                                </li>
+                                <li class="finding good" id="finding-ssl">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="finding-icon"><polyline points="20 6 9 17 4 12"/></svg>
+                                    <span class="finding-text">HTTPS verified. Valid SSL certificate registered (DigiCert TLS).</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Pitch Generator Panel -->
+            <div class="glass-card pitch-panel">
+                <div class="panel-header">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="panel-icon icon-purple" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>
+                    <h2>AI-Generated Cold Pitch Copy</h2>
+                    <button class="copy-btn" id="btn-copy" disabled>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>
+                        Copy
+                    </button>
+                </div>
+                
+                <div class="pitch-body">
+                    <div class="dashboard-placeholder" id="pitch-placeholder">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="muted-icon"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
+                        <h3>Pitch Draft will load here</h3>
+                        <p>Once website audit compiles, our AI drafts custom outreach messages customized to the prospect's tech weaknesses.</p>
+                    </div>
+
+                    <div class="pitch-content hidden" id="pitch-content">
+                        <div class="email-metadata" id="email-meta">
+                            <div><strong>To:</strong> <span id="meta-recipient">Michael Santore (Chicago Pizza House)</span></div>
+                            <div><strong>Subject:</strong> <span id="meta-subject">Quick question regarding chicagopizzahouse.com load speed</span></div>
+                        </div>
+                        <div class="pitch-text-box">
+                            <textarea id="pitch-text" readonly></textarea>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="app-footer">
+        <p>&copy; 2026 A1 Tech Solution. Developed as an interactive agency showcase.</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
